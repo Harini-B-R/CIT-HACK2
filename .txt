@@ -1,0 +1,2 @@
+# .streamlit/secrets.toml
+openai_api_key = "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"

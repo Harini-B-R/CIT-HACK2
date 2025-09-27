@@ -1,0 +1,119 @@
+/* --- Custom CSS for Streamlit App --- */
+
+/* General Background Color for the whole app */
+body {
+    background-color: #f7f9fc; /* Light, clean background */
+}
+
+/* Main Container Styling for content */
+.stApp {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* ---------------------------------------------------- */
+/* 1. AUTH PAGE STYLING (Login/Register) */
+/* ---------------------------------------------------- */
+
+.auth-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Soft shadow for lift */
+    border-top: 5px solid #4a5cff; /* Blue accent line */
+    margin-top: 20px;
+}
+
+/* Style for the button toggles in the Auth Page */
+.stButton>button[kind="secondary"] {
+    background-color: #f1f1f1 !important;
+    color: #495057 !important;
+}
+
+/* Input field styling */
+div[data-testid="stTextInput"] > div > div > input {
+    background-color: #ffffff; 
+    border: 1px solid #ced4da; 
+    color: #495057; 
+    border-radius: 6px;
+}
+
+/* ---------------------------------------------------- */
+/* 2. COMPLETION BANNER STYLING (Attractive) */
+/* ---------------------------------------------------- */
+
+.completion-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #e6ffed; /* Light green background */
+    border: 2px solid #28a745; /* Green border */
+    color: #155724; /* Dark green text */
+    padding: 20px 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.1);
+}
+
+.completion-icon {
+    font-size: 3em;
+    margin-right: 20px;
+}
+
+.completion-message {
+    flex-grow: 1;
+    font-size: 1.1em;
+    line-height: 1.4;
+}
+
+.completion-percent {
+    font-size: 1.5em;
+    font-weight: 900;
+    color: #28a745;
+    background-color: #d4edda;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-left: 20px;
+}
+
+/* ---------------------------------------------------- */
+/* 3. GENERAL STYLING (Buttons, Metrics, Sidebar) */
+/* ---------------------------------------------------- */
+
+/* Style for the overall sidebar itself */
+[data-testid="stSidebar"] {
+    background-color: #e9ecef; 
+    border-right: 1px solid #dee2e6;
+}
+
+/* Style the primary buttons */
+.stButton>button[kind="primary"] {
+    background-color: #4a5cff !important; 
+    color: white !important;
+    border-radius: 8px !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    transition: background-color 0.3s !important;
+}
+
+.stButton>button[kind="primary"]:hover {
+    background-color: #3e4bdb !important;
+    color: white !important;
+}
+
+/* Style for the KPI Metrics (st.metric) */
+div[data-testid="stMetric"] {
+    background-color: #ffffff; 
+    border: 1px solid #dee2e6; 
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+}
+
+/* Metric Value Style */
+div[data-testid="stMetricValue"] {
+    font-size: 28px;
+    font-weight: 700;
+    color: #343a40; 
+}
